@@ -89,7 +89,7 @@ http://localhost:3000
 ---
 
 ## 🧠 Project Architecture
-
+```
 src/
 └── app/
 ├── components/
@@ -110,7 +110,7 @@ src/
 ├── globals.css
 ├── layout.js
 └── page.js
-
+```
 ---
 
 ## ⚠️ Challenges Faced & Solutions
