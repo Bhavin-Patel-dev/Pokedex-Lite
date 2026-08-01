@@ -71,9 +71,9 @@ Used for icons like search, favorite (heart), etc.
 
 ### 1. Clone the repository
 
-git clone `https://github.com/Bhavin-Patel-dev/pokedex-lite.git`
+`git clone https://github.com/Bhavin-Patel-dev/Pokedex-lite.git`
 
-cd `pokedex-lite`
+`cd Pokedex-lite`
 
 ### 2. Install dependencies
 
